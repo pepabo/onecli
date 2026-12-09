@@ -7,12 +7,12 @@ workflows:
         - 'dependabot/fetch-metadata@v3.1.0'
     '.github/workflows/release.yml':
         - 'actions/checkout@v4.4.0'
-        - 'actions/setup-go@v5.6.0'
+        - 'actions/setup-go@v7.1.0'
         - 'goreleaser/goreleaser-action@v6.4.0'
     '.github/workflows/tagpr.yml':
         - 'actions/checkout@v4.4.0'
         - 'actions/create-github-app-token@v1.12.0'
-        - 'actions/setup-go@v5.6.0'
+        - 'actions/setup-go@v7.1.0'
         - 'goreleaser/goreleaser-action@v6.4.0'
         - 'songmu/tagpr@v1.22.0'
     '.github/workflows/test.yml':
@@ -33,6 +33,11 @@ dependencies:
     'actions/setup-go@v5.6.0':
         ref: 'v5.6.0'
         commit: 'sha1-40f1582b2485089dde7abd97c1529aa768e1baff'
+        owner_id: 44036562
+        repo_id: 192624594
+    'actions/setup-go@v7.1.0':
+        ref: 'v7.1.0'
+        commit: 'sha1-d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         owner_id: 44036562
         repo_id: 192624594
     'dependabot/fetch-metadata@v3.1.0':
