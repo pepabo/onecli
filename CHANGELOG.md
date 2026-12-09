@@ -1,5 +1,15 @@
 # Changelog
 
+## [v0.5.1](https://github.com/pepabo/onecli/compare/v0.5.0...v0.5.1) - 2026-12-09
+
+- build(deps): bump github.com/onelogin/onelogin-go-sdk/v4 from 4.8.0 to 4.10.0 by @dependabot[bot] in https://github.com/pepabo/onecli/pull/36
+- build(deps): bump github.com/onelogin/onelogin-go-sdk/v4 from 4.10.0 to 4.13.0 by @dependabot[bot] in https://github.com/pepabo/onecli/pull/37
+- build(deps): bump github.com/stretchr/testify from 1.11.1 to 1.12.0 by @dependabot[bot] in https://github.com/pepabo/onecli/pull/38
+- build(deps): bump github.com/onelogin/onelogin-go-sdk/v4 from 4.13.0 to 4.18.0 by @dependabot[bot] in https://github.com/pepabo/onecli/pull/40
+- build(deps): bump github.com/stretchr/testify from 1.12.0 to 1.12.1 by @dependabot[bot] in https://github.com/pepabo/onecli/pull/39
+- build(deps): bump github.com/onelogin/onelogin-go-sdk/v4 from 4.18.0 to 4.19.0 by @dependabot[bot] in https://github.com/pepabo/onecli/pull/41
+- GitHub Actionsの依存をロックファイルで固定する by @buty4649 in https://github.com/pepabo/onecli/pull/43
+
 ## [v0.5.0](https://github.com/pepabo/onecli/compare/v0.4.0...v0.5.0) - 2026-06-17
 
 - build(deps): bump github.com/stretchr/testify from 1.10.0 to 1.11.0 by @dependabot[bot] in https://github.com/pepabo/onecli/pull/25
