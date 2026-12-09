@@ -9,3 +9,16 @@ updates:
     labels:
       - "dependencies"
       - "go"
+
+  # GitHub Actions (also updates .github/workflows/actions.lock)
+  - package-ecosystem: "github-actions"
+    directories:
+      - "/"
+      - "/.github/actions/*"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+    labels:
+      - "dependencies"
+      - "github-actions"
