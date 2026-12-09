@@ -8,10 +8,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
         with:
           fetch-depth: 0
 
-      - uses: ./.github/actions/release
+      - uses: $/.github/actions/release
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
